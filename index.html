@@ -50,14 +50,13 @@ button,input{font:inherit}button{cursor:pointer;border:0;color:inherit}
 .toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);background:#2a2040;border:1px solid #54349a;padding:10px 16px;border-radius:12px;z-index:90;max-width:90%;text-align:center}
 .my-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:10px}.thumb{position:relative;aspect-ratio:3/4;border-radius:14px;overflow:hidden;background:var(--panel2);border:1px solid var(--line);cursor:pointer}.thumb img,.thumb video{width:100%;height:100%;object-fit:cover;display:block}.thumb .t{position:absolute;inset:0;display:grid;place-items:center;padding:10px;text-align:center;font-weight:700;font-size:13px;overflow:hidden}.thumb small{position:absolute;left:8px;bottom:6px;background:rgba(0,0,0,.55);padding:2px 7px;border-radius:8px;font-size:11px}
 .field{width:100%;background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:12px;color:#fff;margin:6px 0 14px;outline:none}label.l{font-size:13px;color:var(--muted)}.pedit{display:flex;align-items:center;gap:16px;margin:14px 0 18px}.pedit .avatar{width:78px;height:78px;font-size:26px;cursor:pointer}.pedit .btns{display:grid;gap:8px}
-.auth{position:fixed;inset:0;z-index:100;background:var(--bg);overflow:auto;display:grid;place-items:center;padding:24px}.auth .box{width:100%;max-width:400px;padding:8px 0 calc(24px + env(safe-area-inset-bottom))}.auth img{width:84px;height:84px;border-radius:22px;display:block;margin:0 auto 12px}.auth h1{text-align:center;margin:0 0 4px;font-size:26px;letter-spacing:-.7px}.auth .asub{text-align:center;margin:0 0 22px;color:var(--muted)}.auth .link{background:none;color:#c5a8ff;padding:12px;width:100%;text-decoration:underline}.pw{position:relative}.pw .eye{position:absolute;right:6px;top:12px;background:none;font-size:18px;padding:4px 9px}
 </style>
 </head>
 <body>
 <div class="app">
 <aside class="sidebar">
   <div class="brand"><div class="logo">C</div> conecta</div>
-  <div class="user-mini"><div class="avatar js-avatar">P</div><div><strong class="js-name">Pyetro</strong><br><small>@<span class="js-user">pyetro</span> · ID <span class="js-id"></span></small></div></div>
+  <div class="user-mini"><div class="avatar js-avatar">P</div><div><strong class="js-name">Pyetro</strong><br><small>@<span class="js-user">pyetro</span> · ID 824 193 507</small></div></div>
   <nav class="nav" id="sideNav">
     <button class="active" data-page="inicio"><span class="ico">⌂</span> Início</button>
     <button data-page="conversas"><span class="ico">▤</span> Conversas</button>
@@ -99,8 +98,8 @@ button,input{font:inherit}button{cursor:pointer;border:0;color:inherit}
     <div class="card"><h3>Conecta por proximidade</h3><p>Troque mensagens com pessoas próximas sem dados móveis ou internet, usando uma conexão direta entre aparelhos compatíveis.</p><div class="row" style="margin-top:14px"><span class="muted">Descoberta por proximidade</span><button class="action secondary" onclick="proximity()">Procurar aparelhos</button></div><p id="nearbyResult"></p></div>
   </section>
   <section id="page-perfil" class="hidden">
-    <div class="card" style="text-align:center;padding:28px"><div class="avatar js-avatar" style="width:78px;height:78px;margin:auto;font-size:25px">P</div><h2 class="js-name" style="margin:12px 0 2px">Pyetro</h2><p>@<span class="js-user">pyetro</span></p><span class="pill">ID <span class="js-id"></span></span><p style="margin-top:16px">Construindo conexões, do meu jeito.</p><button class="action secondary" onclick="showPage('config')">Editar perfil</button></div>
-    <div class="card"><div class="setting"><div><strong>Nome de exibição</strong><p class="js-name">Pyetro</p></div><button class="action ghost" onclick="showPage('config')">✎</button></div><div class="setting"><div><strong>Nome de usuário</strong><p>@<span class="js-user">pyetro</span></p></div><button class="action ghost" onclick="showPage('config')">✎</button></div><div class="setting"><div><strong>Meu ID exclusivo</strong><p class="js-id"></p></div><button class="action ghost" onclick="copyId()">Copiar</button></div></div>
+    <div class="card" style="text-align:center;padding:28px"><div class="avatar js-avatar" style="width:78px;height:78px;margin:auto;font-size:25px">P</div><h2 class="js-name" style="margin:12px 0 2px">Pyetro</h2><p>@<span class="js-user">pyetro</span></p><span class="pill">ID 824 193 507</span><p style="margin-top:16px">Construindo conexões, do meu jeito.</p><button class="action secondary" onclick="showPage('config')">Editar perfil</button></div>
+    <div class="card"><div class="setting"><div><strong>Nome de exibição</strong><p class="js-name">Pyetro</p></div><button class="action ghost" onclick="showPage('config')">✎</button></div><div class="setting"><div><strong>Nome de usuário</strong><p>@<span class="js-user">pyetro</span></p></div><button class="action ghost" onclick="showPage('config')">✎</button></div><div class="setting"><div><strong>Meu ID exclusivo</strong><p>824 193 507</p></div><button class="action ghost" onclick="copyId()">Copiar</button></div></div>
   </section>
   <section id="page-config" class="hidden">
     <div class="card"><h3>Meu perfil</h3><p>Foto, nome e nome de usuário que aparecem para as outras pessoas.</p>
@@ -108,11 +107,6 @@ button,input{font:inherit}button{cursor:pointer;border:0;color:inherit}
       <label class="l" for="inName">Nome de exibição</label><input class="field" id="inName" maxlength="40" autocomplete="off">
       <label class="l" for="inUser">Nome de usuário</label><input class="field" id="inUser" maxlength="21" autocomplete="off" autocapitalize="none" spellcheck="false">
       <button class="action" onclick="saveProfile()">Salvar alterações</button><p id="profileMsg" style="font-size:13px"></p>
-    </div>
-    <div class="card"><h3>Conta</h3>
-      <div class="setting"><div><strong>E-mail</strong><p id="accEmail"></p></div></div>
-      <div class="setting"><div><strong>Backup da conta</strong><p>Guarde o arquivo. Ele permite entrar de novo se você desinstalar o app.</p></div><button class="action secondary" onclick="downloadBackup()">Salvar</button></div>
-      <div class="setting"><div><strong>Sair da conta</strong><p>Para voltar, será preciso digitar a senha.</p></div><button class="action ghost" onclick="logout()">Sair</button></div>
     </div>
     <div class="card"><h3>Segurança e privacidade</h3><p>Escolha um perfil inicial ou ajuste cada proteção individualmente.</p>
       <div class="levels">
@@ -136,24 +130,6 @@ button,input{font:inherit}button{cursor:pointer;border:0;color:inherit}
 <nav class="mobile-nav" id="mobileNav">
   <button class="active" data-page="inicio"><span>⌂</span>Início</button><button data-page="conversas"><span>▤</span>Conversas</button><button data-page="status"><span>◉</span>Status</button><button data-page="explorar"><span>⌕</span>Explorar</button><button data-page="perfil"><span>◎</span>Perfil</button>
 </nav>
-<div class="auth" id="auth"><div class="box">
-  <img src="icon-192.png" alt="">
-  <h1>Conecta</h1><p class="asub" id="authSub"></p>
-  <div id="signupFields">
-    <label class="l" for="suName">Nome de exibição</label><input class="field" id="suName" maxlength="40" autocomplete="name">
-    <label class="l" for="suUser">Nome de usuário</label><input class="field" id="suUser" maxlength="21" autocomplete="username" autocapitalize="none" spellcheck="false" placeholder="ex.: pyetro_01">
-    <label class="l" for="suEmail">E-mail</label><input class="field" id="suEmail" type="email" autocomplete="email" autocapitalize="none" spellcheck="false">
-    <label class="l" for="suPass">Senha (mínimo 6 caracteres)</label><div class="pw"><input class="field" id="suPass" type="password" autocomplete="new-password"><button class="eye" type="button" onclick="togglePw('suPass')" aria-label="Mostrar senha">👁</button></div>
-  </div>
-  <div id="loginFields" class="hidden">
-    <label class="l" for="lgId">E-mail ou nome de usuário</label><input class="field" id="lgId" autocomplete="username" autocapitalize="none" spellcheck="false">
-    <label class="l" for="lgPass">Senha</label><div class="pw"><input class="field" id="lgPass" type="password" autocomplete="current-password" onkeydown="if(event.key==='Enter')authSubmit()"><button class="eye" type="button" onclick="togglePw('lgPass')" aria-label="Mostrar senha">👁</button></div>
-  </div>
-  <p id="authMsg" style="color:#ff9bb0;font-size:13px;min-height:20px;margin:0 0 8px"></p>
-  <button class="action" id="authBtn" style="width:100%;padding:13px" onclick="authSubmit()"></button>
-  <button class="link" onclick="document.getElementById('restoreInput').click()">Já tenho conta · restaurar backup</button>
-  <input type="file" id="restoreInput" accept=".json,application/json" hidden>
-</div></div>
 <input type="file" id="photoInput" accept="image/*" hidden>
 <input type="file" id="mediaInput" accept="image/*,video/*" hidden>
 <input type="file" id="camFallback" accept="image/*" capture="environment" hidden>
@@ -180,7 +156,7 @@ function setLevel(level){document.querySelectorAll('.level').forEach(b=>b.classL
 function toggleSetting(btn){btn.classList.toggle('on');document.querySelectorAll('.level').forEach(b=>b.classList.remove('selected'));document.getElementById('levelDescription').textContent='Configuração personalizada. Você ajustou pelo menos uma opção individualmente.'}
 function findPerson(){let id=document.getElementById('findId').value.trim();document.getElementById('findResult').textContent=id?'Demonstração: nenhum usuário real foi consultado. A busca real exigirá conexão com o servidor.':'Digite um ID para buscar.'}
 function proximity(){document.getElementById('nearbyResult').textContent='Busca demonstrativa. A conexão real por Bluetooth/Wi-Fi Direct ainda precisa ser desenvolvida e autorizada pelos usuários.'}
-function copyId(){const t=account?fmtId(account.id):'';if(!t)return;if(navigator.clipboard)navigator.clipboard.writeText(t).then(()=>alert('ID copiado!')).catch(()=>alert('Seu ID: '+t));else alert('Seu ID: '+t)}
+function copyId(){if(navigator.clipboard)navigator.clipboard.writeText('824 193 507').then(()=>alert('ID copiado!')).catch(()=>alert('Seu ID: 824 193 507'));else alert('Seu ID: 824 193 507')}
 
 /* ===== util ===== */
 const $=id=>document.getElementById(id);
@@ -208,7 +184,7 @@ function saveProfile(){
   const name=$('inName').value.trim(),user=$('inUser').value.trim().replace(/^@+/,'').toLowerCase(),msg=$('profileMsg');
   if(!name){msg.textContent='Digite um nome de exibição.';return}
   if(!/^[a-z0-9_.]{3,20}$/.test(user)){msg.textContent='Nome de usuário: de 3 a 20 caracteres, só letras, números, _ e .';return}
-  profile.name=name;profile.username=user;saveProf();applyProfile();fillProfileForm();
+  profile.name=name;profile.username=user;lsSet('conecta.profile',profile);applyProfile();fillProfileForm();
   msg.textContent='';toast('Perfil atualizado');
 }
 $('photoInput').addEventListener('change',async e=>{
@@ -217,11 +193,11 @@ $('photoInput').addEventListener('change',async e=>{
     const i=await loadImg(f),side=Math.min(i.width,i.height),c=document.createElement('canvas');c.width=c.height=320;
     c.getContext('2d').drawImage(i,(i.width-side)/2,(i.height-side)/2,side,side,0,0,320,320);
     profile.photo=c.toDataURL('image/jpeg',.85);
-    if(!saveProf())toast('Foto aplicada, mas não deu para salvar neste aparelho.');else toast('Foto atualizada');
+    if(!lsSet('conecta.profile',profile))toast('Foto aplicada, mas não deu para salvar neste aparelho.');else toast('Foto atualizada');
     applyProfile();
   }catch(err){toast('Não consegui abrir essa imagem.')}
 });
-function removePhoto(){profile.photo='';saveProf();applyProfile();toast('Foto removida')}
+function removePhoto(){profile.photo='';lsSet('conecta.profile',profile);applyProfile();toast('Foto removida')}
 
 /* ===== status (guardados no aparelho) ===== */
 let statuses=[],urls={},pending=null,viewIdx=0,camStream=null,camFacing='environment',textBg=0;
@@ -345,91 +321,6 @@ toggleSetting=function(b){__toggle(b);saveSettings(null)};
 fillProfileForm();applyProfile();renderStatuses();
 dbAll().then(a=>{statuses=a;renderStatuses()});
 setInterval(renderStatuses,60000);
-
-
-/* ===== conta (cadastro/login guardados no aparelho) ===== */
-let account=lsGet('conecta.account'),pendingAccount=null,authMode='signup';
-function saveProf(){const ok=lsSet('conecta.profile',profile);if(account){account.name=profile.name;account.username=profile.username;account.photo=profile.photo||'';lsSet('conecta.account',account)}return ok}
-function fmtId(id){return String(id).replace(/(\d{3})(\d{3})(\d{3})/,'$1 $2 $3')}
-function newId(){const a=new Uint32Array(1);crypto.getRandomValues(a);return String(100000000+a[0]%900000000)}
-function b64(u8){let t='';u8.forEach(b=>t+=String.fromCharCode(b));return btoa(t)}
-function unb64(t){return Uint8Array.from(atob(t),c=>c.charCodeAt(0))}
-async function hashPw(pw,salt){
-  if(!(window.crypto&&crypto.subtle))throw new Error('nocrypto');
-  const k=await crypto.subtle.importKey('raw',new TextEncoder().encode(pw),'PBKDF2',false,['deriveBits']);
-  const bits=await crypto.subtle.deriveBits({name:'PBKDF2',salt:unb64(salt),iterations:150000,hash:'SHA-256'},k,256);
-  return b64(new Uint8Array(bits));
-}
-function togglePw(id){const i=$(id);i.type=i.type==='password'?'text':'password'}
-function authMsg(t){$('authMsg').textContent=t||''}
-function showAuth(mode){
-  authMode=mode;authMsg('');
-  $('signupFields').classList.toggle('hidden',mode!=='signup');
-  $('loginFields').classList.toggle('hidden',mode!=='login');
-  const t=pendingAccount||account;
-  if(mode==='signup'){$('authSub').textContent='Crie sua conta. Ela fica salva só neste aparelho.';$('authBtn').textContent='Criar conta'}
-  else{
-    $('authSub').textContent=pendingAccount?'Backup de @'+pendingAccount.username+' carregado. Digite sua senha para entrar.':'Entre na sua conta.';
-    $('authBtn').textContent='Entrar';
-    $('lgId').value=t?t.username:'';$('lgPass').value='';
-  }
-  $('auth').classList.remove('hidden');
-}
-function applyAccount(){
-  document.querySelectorAll('.js-id').forEach(e=>e.textContent=account?fmtId(account.id):'');
-  $('accEmail').textContent=account?account.email:'';
-}
-function enterApp(){
-  profile={name:account.name,username:account.username,photo:account.photo||''};
-  lsSet('conecta.profile',profile);lsSet('conecta.session',1);
-  applyProfile();fillProfileForm();applyAccount();renderStatuses();
-  ['suName','suUser','suEmail','suPass','lgPass'].forEach(i=>$(i).value='');
-  $('auth').classList.add('hidden');showPage('inicio');
-}
-async function authSubmit(){
-  authMsg('');const btn=$('authBtn');btn.disabled=true;
-  try{
-    if(authMode==='signup'){
-      const name=$('suName').value.trim(),user=$('suUser').value.trim().replace(/^@+/,'').toLowerCase(),email=$('suEmail').value.trim().toLowerCase(),pass=$('suPass').value;
-      if(!name)return authMsg('Digite seu nome de exibição.');
-      if(!/^[a-z0-9_.]{3,20}$/.test(user))return authMsg('Nome de usuário: de 3 a 20 caracteres, só letras, números, _ e .');
-      if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))return authMsg('Digite um e-mail válido.');
-      if(pass.length<6)return authMsg('A senha precisa ter pelo menos 6 caracteres.');
-      const salt=b64(crypto.getRandomValues(new Uint8Array(16))),hash=await hashPw(pass,salt);
-      const acc={v:1,id:newId(),email,username:user,name,photo:'',salt,hash,created:Date.now()};
-      if(!lsSet('conecta.account',acc))return authMsg('Não consegui salvar a conta neste aparelho.');
-      account=acc;enterApp();toast('Conta criada! Bem-vindo(a), '+name+'.');
-    }else{
-      const t=pendingAccount||account,idv=$('lgId').value.trim().replace(/^@+/,'').toLowerCase(),pass=$('lgPass').value;
-      if(!idv||!pass)return authMsg('Preencha o e-mail ou usuário e a senha.');
-      const ok=(idv===t.email||idv===t.username)&&(await hashPw(pass,t.salt))===t.hash;
-      if(!ok)return authMsg('E-mail/usuário ou senha incorretos.');
-      if(pendingAccount){account=pendingAccount;pendingAccount=null;lsSet('conecta.account',account)}
-      enterApp();toast('Bem-vindo(a) de volta!');
-    }
-  }catch(e){authMsg(e&&e.message==='nocrypto'?'Abra o app pelo link https para criar a conta.':'Algo deu errado. Tente de novo.')}
-  finally{btn.disabled=false}
-}
-function logout(){
-  if(!confirm('Sair da conta? Para voltar, será preciso digitar a senha.'))return;
-  lsSet('conecta.session',0);pendingAccount=null;showAuth('login');
-}
-function downloadBackup(){
-  if(!account)return;
-  const blob=new Blob([JSON.stringify({app:'conecta',v:1,account})],{type:'application/json'}),a=document.createElement('a');
-  a.href=URL.createObjectURL(blob);a.download='conecta-backup-'+account.username+'.json';document.body.appendChild(a);a.click();a.remove();
-  setTimeout(()=>URL.revokeObjectURL(a.href),4000);toast('Backup salvo. Guarde esse arquivo!');
-}
-$('restoreInput').addEventListener('change',async e=>{
-  const f=e.target.files[0];e.target.value='';if(!f)return;
-  try{
-    const d=JSON.parse(await f.text()),a=d&&d.account;
-    if(!d||d.app!=='conecta'||!a||['id','email','username','name','salt','hash'].some(k=>typeof a[k]!=='string'))throw 0;
-    pendingAccount=a;showAuth('login');
-  }catch(err){authMsg('Esse arquivo não é um backup do Conecta.')}
-});
-if(account&&lsGet('conecta.session')===1){profile={name:account.name,username:account.username,photo:account.photo||''};applyProfile();fillProfileForm();applyAccount();$('auth').classList.add('hidden')}
-else showAuth(account?'login':'signup');
 
 /* ===== PWA: registra o service worker (offline) ===== */
 if('serviceWorker' in navigator){window.addEventListener('load',()=>{navigator.serviceWorker.register('sw.js').catch(()=>{})})}
